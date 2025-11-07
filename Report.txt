@@ -14,6 +14,10 @@ i also discovered that most of the data distribution has moderately skewed and t
 ##Metrics 
 
 the metrics from my model shows that it was able to predict most of the  Best whines and the bad whines correctly but it still strugled with predicting some bad whines and good whine  and it struggles with predicting Good whines saying that it is bad 
+True positive= 567
+True negative=205
+falsepositive= 84
+falsenegative=49
 
 
 
