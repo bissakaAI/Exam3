@@ -1,0 +1,22 @@
+MODEL INTERPRETATION AND BUSINESS IMPACT REORT
+
+
+i unzipped the file and loaded the whitewine dataset.during prelimenary data analysis i checked for duplicate,shape and distribution of the dataset and i discovered that the dataset has a coorrect datatype for all the columns and also it hstandard deviation was only high for fre sulfur dioxide and total sulfur dioxide columns and also residual sugar.I also discovered that the dataset has no missing values but it had 937 duplicate rows. i decided not to drop it because there is no evidence that signifies that those rows where indeed duplicates since differnt whines can have the same features but also it occupies about 20% of the data set so i coudnt drop it. 
+
+
+The low standard deviations shows that the values of the features are not widely spread apart so we most likely dont have outliers 
+The target colum was numeric and likewise every other columns but i neded to clasiffy the target column so i gave it a mapping function that sucessfuly classifies the quality into good, bad and so on. 
+
+i did a univariate analysis for the columns  and i was seing out liers for many of the columns in the box plot but these values are not necessary outliers. so i could not drop them and i left it like that since the question was very specific in the things it wanted us to dont
+i also discovered that most of the data distribution has moderately skewed and the higly skewed ones has a skweness of less than 2 which is very small compared to datasets i have worked with in the past.I can assume that the data a number of the columns is close to normal distribution
+
+
+##Metrics 
+
+the metrics from my model shows that it was able to predict most of the  Best whines and the bad whines correctly but it still strugled with predicting some bad whines and good whine  and it struggles with predicting Good whines saying that it is bad 
+
+
+
+#from this my model whine producers can understand and get insights as to which features really has effect on whine quality. and saves them the cost of including ingredients that has little to no effect innthe quality of the whine and focus on the relevamnt ones 
+
+
